@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagramas UML - Sequência e Máquina de Estados</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation">
+        <!-- Slide 1: Cover -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content cover">
+                <div class="cover-badge">Aula de Programação</div>
+                <h1 class="cover-title">Diagramas de Sequência e Máquina de Estados</h1>
+                <p class="cover-subtitle">Desvendando o GPS e o manual de instruções do seu código</p>
+                <div class="cover-footer">
+                    <div class="cover-tag">UML</div>
+                    <div class="cover-tag">Diagramas</div>
+                    <div class="cover-tag">Engenharia de Software</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Intro -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2 class="slide-title">E aí! Tudo na paz?</h2>
+                <div class="content-box">
+                    <p class="text-large">Bora pra nossa aula de hoje. Pode pegar o café, sentar confortavelmente que a gente vai desvendar dois diagramas que parecem complicados, mas que no fundo, no fundo, são mais simples que fazer miojo.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Hoje vamos falar de:</h3>
+                    <ul class="topic-list">
+                        <li>Diagrama de Sequência</li>
+                        <li>Diagrama de Máquina de Estados</li>
+                    </ul>
+                </div>
+                <p class="text-muted">Pensa neles como se fossem o GPS e o manual de instruções do seu código.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3: Sequence Diagram Intro -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <span class="badge">Parte 1</span>
+                    <h2 class="slide-title">O Diagrama de Sequência</h2>
+                    <p class="subtitle">O "Quem falou com quem?"</p>
+                </div>
+                
+                <div class="example-box">
+                    <h3>Exemplo: Organizando um Churrasco</h3>
+                    <div class="chat-messages">
+                        <div class="message">
+                            <strong>Você:</strong> "E aí, galera, bora fazer um churras no sábado?"
+                        </div>
+                        <div class="message">
+                            <strong>João:</strong> "Tô dentro! Eu levo a carne."
+                        </div>
+                        <div class="message">
+                            <strong>Maria:</strong> "Opa, eu levo o pão de alho e o refri."
+                        </div>
+                        <div class="message">
+                            <strong>Você:</strong> "Fechado! Sábado na minha casa às 13h."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p><strong>O Diagrama de Sequência é exatamente isso!</strong> Ele é a fofoca organizada do seu sistema. Mostra quais objetos conversam entre si, quais mensagens eles trocam e em que ordem isso acontece.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Sequence Components -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content">
+                <h2 class="slide-title">Os Ingredientes do Diagrama de Sequência</h2>
+                
+                <div class="components-grid">
+                    <div class="component-card">
+                        <div class="component-icon">👥</div>
+                        <h3>Atores/Objetos</h3>
+                        <p>As "pessoas" que participam da conversa. No código: TelaDeLogin, BancoDeDados, SistemaDeAutenticacao, etc.</p>
+                    </div>
+
+                    <div class="component-card">
+                        <div class="component-icon">⏱️</div>
+                        <h3>Linhas de Vida</h3>
+                        <p>Linhas verticais embaixo de cada objeto. O tempo vai passando de cima para baixo.</p>
+                    </div>
+
+                    <div class="component-card">
+                        <div class="component-icon">💬</div>
+                        <h3>Mensagens</h3>
+                        <p>Setas que vão de uma linha de vida para outra. Representam a comunicação, tipo uma chamada de função.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Sequence Example -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-title">Exemplo Prático: Login em um App</h2>
+                
+                <div class="steps-box">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <p>O Usuário digita e-mail e senha na Tela de Login</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <p>A Tela de Login envia esses dados para o Sistema</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <p>O Sistema verifica no Banco de Dados se tá tudo certo</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <p>O Banco de Dados responde se o usuário existe</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">5</span>
+                        <p>O Sistema libera ou bloqueia o acesso</p>
+                    </div>
+                </div>
+
+                <div class="diagram-container">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_wmzgw5wmzgw5wmzg-WPHlTwOvHK3KB17udx3XWgXZseinDP.png" alt="Diagrama de Sequência - Login" class="diagram-image">
+                </div>
+
+                <p class="text-center text-accent"><strong>É literalmente o passo a passo da conversa!</strong></p>
+            </div>
+        </div>
+
+        <!-- Slide 6: State Machine Intro -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content">
+                <div class="slide-header">
+                    <span class="badge badge-secondary">Parte 2</span>
+                    <h2 class="slide-title">O Diagrama de Máquina de Estados</h2>
+                    <p class="subtitle">O "Qual é o status?"</p>
+                </div>
+
+                <div class="example-box">
+                    <h3>Exemplo: Seu Micro-ondas</h3>
+                    <p>Ele não pode estar "esquentando" e "desligado" ao mesmo tempo, certo? Ele tem estados diferentes:</p>
+                    
+                    <div class="states-list">
+                        <div class="state-item">
+                            <span class="state-badge">Estado 1</span>
+                            <p>Em espera (com o relógio na tela)</p>
+                        </div>
+                        <div class="state-item">
+                            <span class="state-badge">Estado 2</span>
+                            <p>Programando (quando você digita o tempo)</p>
+                        </div>
+                        <div class="state-item">
+                            <span class="state-badge">Estado 3</span>
+                            <p>Aquecendo (quando ele tá rodando e fazendo barulho)</p>
+                        </div>
+                        <div class="state-item">
+                            <span class="state-badge">Estado 4</span>
+                            <p>Finalizado (quando ele apita)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <p><strong>O Diagrama de Máquina de Estados</strong> mostra todos os estados possíveis de um único objeto e como ele transita entre esses estados.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: State Machine Example -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2 class="slide-title">Exemplo Prático: Carrinho de Compras Online</h2>
+                
+                <div class="flow-box">
+                    <div class="flow-item">
+                        <span class="flow-icon">🛒</span>
+                        <p><strong>Vazio:</strong> Estado inicial do carrinho</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <span class="flow-icon">✅</span>
+                        <p><strong>Ativo:</strong> Quando você adiciona o primeiro item</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <span class="flow-icon">⏳</span>
+                        <p><strong>Aguardando Pagamento:</strong> Ao clicar em "Finalizar Compra"</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item">
+                        <span class="flow-icon">💳</span>
+                        <p><strong>Pago:</strong> Pagamento aprovado</p>
+                    </div>
+                </div>
+
+                <div class="diagram-container">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/imagem%202.PNG-3DugzyYIYOaHkmbvcBiwFlIm9PGM1h.png" alt="Diagrama de Máquina de Estados - Carrinho" class="diagram-image">
+                </div>
+
+                <p class="text-center text-muted">É como um mapa dos status que uma coisa pode ter durante sua existência no sistema.</p>
+            </div>
+        </div>
+
+        <!-- Slide 8: Activity -->
+        <div class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2 class="slide-title">Atividade Prática: O "Netflix" da Vida Real</h2>
+                
+                <div class="activity-section">
+                    <h3>Para o Diagrama de Sequência:</h3>
+                    <div class="activity-box">
+                        <p>Pense na ação de dar play em um filme.</p>
+                        <ul>
+                            <li>Quais "objetos" participam dessa conversa? (Dica: Usuário, Interface do App, Servidor da Netflix...)</li>
+                            <li>Quais mensagens eles trocam?</li>
+                            <li>Tente rabiscar num papel a sequência: o que acontece depois que o usuário clica no botão de play?</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="activity-section">
+                    <h3>Para o Diagrama de Máquina de Estados:</h3>
+                    <div class="activity-box">
+                        <p>Agora, pense apenas no player de vídeo.</p>
+                        <ul>
+                            <li>Quais são os possíveis "estados" dele? (Dica: Pausado, Carregando, Reproduzindo...)</li>
+                            <li>Quais ações fazem ele mudar de um estado para outro? (Ex: Apertar o botão de pause, a internet ficar lenta, o filme acabar)</li>
+                            <li>Desenhe as bolinhas dos estados e as setas das transições.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Summary -->
+        <div class="slide" data-slide="9">
+            <div class="slide-content">
+                <h2 class="slide-title">Resumo Final pra não esquecer!</h2>
+                
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <h3>Diagrama de Sequência</h3>
+                        <p class="summary-focus">Foca na CONVERSA entre vários objetos ao longo do tempo.</p>
+                        <p class="summary-description">É o roteiro de uma cena.</p>
+                        <p class="summary-question">"Quem fala o quê e quando?"</p>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>Diagrama de Máquina de Estados</h3>
+                        <p class="summary-focus">Foca nos ESTADOS de um único objeto.</p>
+                        <p class="summary-description">É a biografia do personagem, mostrando como ele muda.</p>
+                        <p class="summary-question">"Qual o status dele agora e como ele pode mudar?"</p>
+                    </div>
+                </div>
+
+                <div class="conclusion-box">
+                    <p>Parece muita coisa no começo, mas esses diagramas são como superpoderes para um programador. Eles te ajudam a pensar e organizar a lógica antes de escrever uma única linha de código, evitando um monte de dor de cabeça.</p>
+                    <p class="text-accent"><strong>Mandou bem hoje!</strong> Continue praticando essa forma de pensar, e logo você vai estar desenhando esses fluxos de olhos fechados.</p>
+                    <p class="text-large">Até a próxima aula!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="navigation">
+        <button id="prevBtn" class="nav-button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            Anterior
+        </button>
+        
+        <div class="slide-indicators" id="indicators"></div>
+        
+        <button id="nextBtn" class="nav-button">
+            Próximo
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <div class="slide-counter">
+        <span id="currentSlide">1</span> / <span id="totalSlides">9</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
